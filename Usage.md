@@ -1,6 +1,6 @@
 # Functions
 | Function        | Functionality |
-| ------------- | -----:|
+| ------------- | -----|
 | string       | Generates a random string |
 | integer | Generates a random integer |
 | password  |   Generates an alphanumeric password with at least one lowercase character, at least one uppercase character, and at least three digits |
