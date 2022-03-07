@@ -7,7 +7,7 @@
 | [bytes](#bytes)   |  Generates a random byte string. |
 | [hex](#hex)   |  Generates a random byte string. |
 | [urlsafe](#urlsafe)   |  Generates a random byte string. |
-| [database](#database)  | Generates a random ID using any of the above functions, then it checks it's uniqueness against database. |
+| [database](#database)  | Generates a random ID using the `string` or `integer` functions, then it checks it's uniqueness against database. |
 
 ## string
 The string function generates a random string value. Possible arguments are:
