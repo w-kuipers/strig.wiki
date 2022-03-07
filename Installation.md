@@ -1,5 +1,3 @@
-## Installation
-
 ### Install using PIP
 
     pip install simpleUID
