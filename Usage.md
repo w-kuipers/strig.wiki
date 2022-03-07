@@ -38,18 +38,21 @@ The password function generates a random alphanumeric password that is at least 
 ## bytes
 The bytes function returns a random byte string containing 32 bytes. Possible arguments are:
 | Argument | Default | Type | Functionality |
+| ------------- |--- |------ | -----|
 | length | 32 | int | Length in bytes |
 | ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
 
 ## hex
 The hex function returns a random text string in hexadecimal. The string has 32 random bytes, each byte converted to two hex digits. Possible arguments are:
 | Argument | Default | Type | Functionality |
+| ------------- |--- |------ | -----|
 | length | 32 | int | Length in bytes |
 | ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
 
 ## urlsafe
 The urlsafe function returns a random URL safe text string containing 32 bytes. The text is Base64 encoded, so on average each byte results in approximately 1.3 characters. Possible arguments are:
 | Argument | Default | Type | Functionality |
+| ------------- |--- |------ | -----|
 | length | 32 | int | Length in bytes |
 | ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
 
@@ -66,6 +69,7 @@ The database function wraps around either the [string](#string) or the [integer]
 
 Possible arguments are:
 | Argument | Default | Type | Functionality |
+| ------------- |--- |------ | -----|
 | cursor | undefined | dictionary | SQL database [cursor object](#cursor-object) |
 
 ### Cursor object
