@@ -15,7 +15,7 @@ The string function generates a random string value. Possible arguments are:
 | ------------- |--- |------ | -----|
 | length | 6 | int | Length in characters |
 | prefix | None | str | Prefix to add before the output string. The prefix will not affect the character length of the output. So the total length will be the length of the generated ID plus the length of the prefix. |
-| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
+| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 1000. This can be omitted by setting "ignore_max_length" to True |
 | type | all | str | The function can output `letters` and `numbers`. |
 | uppercase_only | False | bool | Output only uppercase letters. Numbers will stay the same. |
 | lowercase_only | False | bool | Output only lowercase letters. Numbers will stay the same. |
@@ -26,35 +26,35 @@ The integer function generates a random integer value. Possible arguments are:
 | ------------- |--- |------ | -----|
 | length | 6 | int | Length in characters |
 | prefix | None | int | Prefix to add before the output string. The prefix will not affect the character length of the output. So the total length will be the length of the generated ID plus the length of the prefix. |
-| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
+| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 1000. This can be omitted by setting "ignore_max_length" to True |
 
 ## password
 The password function generates a random alphanumeric password that is at least 3 characters long and with at least one lowercase character and one upppercase character. Possible arguments are:
 | Argument | Default | Type | Functionality |
 | ------------- |--- |------ | -----|
 | length | 10 | int | Length in characters |
-| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
+| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 1000. This can be omitted by setting "ignore_max_length" to True |
 
 ## bytes
 The bytes function returns a random byte string containing 32 bytes. Possible arguments are:
 | Argument | Default | Type | Functionality |
 | ------------- |--- |------ | -----|
 | length | 32 | int | Length in bytes |
-| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
+| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 1000. This can be omitted by setting "ignore_max_length" to True |
 
 ## hex
 The hex function returns a random text string in hexadecimal. The string has 32 random bytes, each byte converted to two hex digits. Possible arguments are:
 | Argument | Default | Type | Functionality |
 | ------------- |--- |------ | -----|
 | length | 32 | int | Length in bytes |
-| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
+| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 1000. This can be omitted by setting "ignore_max_length" to True |
 
 ## urlsafe
 The urlsafe function returns a random URL safe text string containing 32 bytes. The text is Base64 encoded, so on average each byte results in approximately 1.3 characters. Possible arguments are:
 | Argument | Default | Type | Functionality |
 | ------------- |--- |------ | -----|
 | length | 32 | int | Length in bytes |
-| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 100000. This can be omitted by setting "ignore_max_length" to True |
+| ignore_max_length | False | bool | Normally the program will fail when the length is set to a value higher than 1000. This can be omitted by setting "ignore_max_length" to True |
 
 Two string arguments `padding` and `encoded` can be passed into the urlsafe function. 
 
